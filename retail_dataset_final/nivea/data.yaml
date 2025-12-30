@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['kerem_nivea']
+
+roboflow:
+  workspace: iot-nrzq6
+  project: yolov5_add_item
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/iot-nrzq6/yolov5_add_item/dataset/1

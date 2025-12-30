@@ -1,0 +1,14 @@
+names:
+- apple
+- Blue bottle
+- nivea
+- parachute hair oil
+- Colgate Toothpaste
+- Kissan Mixed Fruit Jam
+- Moong Dal
+- Nivea Facewash
+nc: 8
+path: C:\Users\Piyush\retail_dataset_final\yolo
+test: test\images
+train: train\images
+val: val\images

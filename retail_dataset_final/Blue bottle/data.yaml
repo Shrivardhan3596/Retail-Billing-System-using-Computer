@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['W_bottle']
+
+roboflow:
+  workspace: taichung-municipal-longjin-senior-high-school
+  project: obj_01
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/taichung-municipal-longjin-senior-high-school/obj_01/dataset/2

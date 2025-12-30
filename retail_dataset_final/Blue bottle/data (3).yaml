@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['bottle']
+
+roboflow:
+  workspace: ksu-hri
+  project: hri_rvt
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/ksu-hri/hri_rvt/dataset/2
